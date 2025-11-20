@@ -1,6 +1,6 @@
 # Avatar Generator
 
-A customizable avatar generator with a clean, modern interface inspired by CAL.com's design aesthetic. Create your personal profile picture with a variety of face shapes, hairstyles, eyes, mouths, accessories, outfits, and backgrounds.
+A customizable avatar generator with a clean, modern interface. Create your personal profile picture with a variety of face shapes, hairstyles, eyes, mouths, accessories, outfits, and backgrounds.
 
 ## Features
 
