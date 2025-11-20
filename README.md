@@ -121,6 +121,11 @@ The project uses shadcn/ui components:
 
 The app automatically selects the first face when you load the page to get you started quickly.
 
+## Credits
+
+Special thanks to [DrawKit](https://www.drawkit.com/illustrations/notion-style-avatar-creator) for the amazing illustrations.
+
+
 ## Contributing
 
 Contributions are welcome! Feel free to open issues or submit pull requests.
